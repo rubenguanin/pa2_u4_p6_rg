@@ -15,7 +15,7 @@ public class ReporteService {
     private ReporteRepositoryImpl reporteRepositoryImpl;
 
     public List<Reporte> buscarTodos() {
-        return (List<Reporte>) this.reporteRepositoryImpl.findAll();
+        return this.reporteRepositoryImpl.findAll().list();
     }
 
     public Reporte buscarPorId(Integer id) {
@@ -39,7 +39,7 @@ public class ReporteService {
         // no hace falta realizar explicitamnete un update
     }
 
-    public void actualizar(Reporte reporte) {
+    public void actualizar1(Reporte reporte) {
         Reporte reporteBase = this.buscarPorId(reporte.getId());
     }
 

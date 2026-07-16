@@ -1,5 +1,5 @@
-package ec.edu.uce.application.service;
+//package ec.edu.uce.application.service;
 
-public class Auditor {
+//public class Auditor {
 
-}
+//}
