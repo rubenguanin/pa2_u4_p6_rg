@@ -1,4 +1,4 @@
-package ec.edu.uce.application.service;
+package ec.edu.uce.application.interceptors;
 
 public class Auditor {
 
